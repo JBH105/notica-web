@@ -70,7 +70,7 @@ export function Hero() {
         <li><b>50-60%</b><span>Profit margin</span></li>
         <li><b>6-12</b><span>Months ROI</span></li>
         <li><b>No</b><span>Royalty model</span></li>
-        <li><b>60</b><span>Stores</span></li>
+        <li><b>{locations.length}</b><span>Stores</span></li>
       </ul>
       <svg className="hero-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 50 480 50 720 20s480-40 720 10V80H0z" /></svg>
     </section>
