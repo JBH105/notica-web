@@ -512,4 +512,28 @@ export const locations = [
     iframeSrc:
       "https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d931.5419567756628!2d77.7675386!3d20.9457744!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjDCsDU2JzQ0LjUiTiA3N8KwNDYnMDMuNSJF!5e0!3m2!1sen!2sin!4v1746598920097!5m2!1sen!2sin",
   },
+  {
+    id: "loc-65",
+    title: "Shankar Nagar, Khamgaon",
+    owner: "Ganeshbhai",
+    area: "Khamgaon",
+    iframeSrc:
+      "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4426.960999177382!2d76.57645027524796!3d20.70781088086278!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjDCsDQyJzI4LjEiTiA3NsKwMzQnNDQuNSJF!5e1!3m2!1sen!2sin!4v1796715067850!5m2!1sen!2sin",
+  },
+  {
+    id: "loc-66",
+    title: "Gyanbarao Deshmukh Tower, Tilak Road, near Shani Mandir, Pusad",
+    owner: "Shambhai",
+    area: "Pusad",
+    iframeSrc:
+      "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4449.929829077159!2d77.5666286752264!3d19.906578581477195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTnCsDU0JzIzLjciTiA3N8KwMzQnMDkuMSJF!5e1!3m2!1sen!2sin!4v1796715156059!5m2!1sen!2sin",
+  },
+   {
+    id: "loc-67",
+    title: "Beltarodi Rd, near Mahindra Provincial Car Showroom, Manish Nagar, Nagpur",
+    owner: "Ashokbhai",
+    area: "Nagpur",
+    iframeSrc:
+      "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4415.664125997998!2d79.07479597525814!3d21.09119308057364!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjHCsDA1JzI4LjMiTiA3OcKwMDQnMzguNSJF!5e1!3m2!1sen!2sin!4v1796715212149!5m2!1sen!2sin",
+  },
 ];
