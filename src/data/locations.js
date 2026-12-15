@@ -536,4 +536,20 @@ export const locations = [
     iframeSrc:
       "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4415.664125997998!2d79.07479597525814!3d21.09119308057364!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjHCsDA1JzI4LjMiTiA3OcKwMDQnMzguNSJF!5e1!3m2!1sen!2sin!4v1796715212149!5m2!1sen!2sin",
   },
+  {
+    id: "loc-68",
+    title: "Dwarka trade center, near landmark one, Padam Nagar, Khandwa",
+    owner: "Vinodbhai",
+    area: "Khandwa",
+    iframeSrc:
+      "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4393.676144315784!2d76.3411305752786!3d21.818957280035665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjHCsDQ5JzA4LjMiTiA3NsKwMjAnMzcuMyJF!5e1!3m2!1sen!2sin!4v1797339501369!5m2!1sen!2sin",
+  },
+   {
+    id: "loc-69",
+    title: "Madan wani complex, bus stop, Ramanand Nagar, Jalgaon",
+    owner: "Ankushbhai",
+    area: "Jalgaon",
+    iframeSrc:
+      "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4418.508024954498!2d75.54471727525585!3d20.995309480645307!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjDCsDU5JzQzLjEiTiA3NcKwMzInNTAuMyJF!5e1!3m2!1sen!2sin!4v1797339561814!5m2!1sen!2sin",
+  },
 ];
